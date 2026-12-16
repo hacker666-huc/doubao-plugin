@@ -1,5 +1,6 @@
 # doubao-purge （需要python环境）
-✔️✔️✔️    🎉🎉🎉
+
+🎉🎉🎉
 -
 把契约移植到**豆包桌面端（豆包工作 / Doubao Work）**，并且做到**每轮自动注入**。
 包含：WorkBuddy/CodeBuddy 插件包、豆包 `SKILL.md` 技能包、一键安装器、CDP 自动注入器、行为验证工具和完整实测记录。
